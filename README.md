@@ -1,9 +1,7 @@
-# Basketballverse Fictional v0.3.7 — League setup
+# Basketballverse Fictional v0.3.8 — Compact league setup
 
-Upload index.html and README.md to the repository root. Leave logos and saved data alone.
+Choose an era, start year, role and team. Review the map, then tap Start season directly underneath it.
 
-Choose your era, start year, role and controlled team. The white ring marks your club on the map. Randomize keeps that team but recalculates alignment, so customize divisions last. Commissioner and Viewer can leave the team unset.
+Use Realign above the map for team swaps, divisions and conferences. Tap a team marker to edit a club, or an available city to choose its identity. Optional creation, import and newspaper history tools are under Custom teams, players & history in the team step.
 
-Realign opens an editor for two conferences with two divisions each. Tap an unlocked club to replace it. Use the dropdown below each club to move it. Auto-balance proposes geographic assignments. Apply saves the layout; Cancel discards it. Use the map for additions and removals.
-
-Alignment is for organization; playoffs still use league-wide seeding. Setup appears before launching a season. Returning to setup from an active season clears its results; do not reset to install the update.
+Upload the extracted index.html and README.md at the repository root. Keep existing logos and browser data. Active saves resume in season; returning to setup clears the active season's results.
