@@ -1,7 +1,7 @@
-# Basketballverse Fictional v0.3.2 — Roster portraits
+# Basketballverse Fictional v0.3.3 — League eras
 
-Replace index.html and README.md in the repository root. Keep the existing logos, identities.json and studio.html. No portrait upload or new season required.
+Replace index.html and README.md in the repository root. No separate image uploads are required.
 
-Open Players → Team roster. Generated players now use a built-in sheet of 100 fictional photographic headshots. The same selection appears in rosters, box scores, leaders and game highlights. Vintage uses grayscale, Classic a warm tint, Modern a lighter treatment and Current the original color. These are color treatments, not separate hairstyles. The six custom player faces and personal photo uploads remain separate.
+The Universe Creator now displays four embedded Basketballverse emblems and leads with the starting years: The Beginning (1946–1973), The Golden Age (1974–1998), The Global Era (1999–2025) and The Future (2026+).
 
-Existing season saves receive portrait IDs on first load. Larger leagues reuse portraits across teams after 100 generated players, never twice on a single roster. The game remains a one-season simulation.
+Tucson remains a selectable market. Team selection, league generation, portraits, gameplay and save keys are unchanged from v0.3.2. The redesigned cards appear in setup; keep your current season if you are still playing it.
