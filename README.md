@@ -1,7 +1,7 @@
-# Basketballverse Fictional v0.3.10 — Teams
+# Basketballverse Fictional v0.3.11 — Pick teams
 
-Upload index.html and README.md to the repository root. Leave logos and browser data intact. Existing seasons resume; returning to setup from a season clears its results.
+Upload the extracted index.html and README.md to the repository root. Leave logos and browser data in place.
 
-01 Era includes the start year and rules. 02 Franchise separates role and controlled club. 03 Teams lists each club with its conference and division. Tap a row to change its logo, move it or replace it. Replacement keeps the slot, lock and control. Use Realign for league-wide changes.
+Pick teams opens a searchable list with the current lineup checked. Tap a club to add or remove it. Choosing a different identity in the same market replaces the previous one. Locked clubs and your controlled team are protected.
 
-Pick teams clears unlocked clubs after confirmation. Use Add team or Show map for individual picks. Randomize uses the requested count and retains your controlled and locked teams.
+Use Clear unlocked for a fresh selection, Selected only to review, and Apply teams to update the list and map. Cancel discards edits. Select at least four clubs before starting a season.
