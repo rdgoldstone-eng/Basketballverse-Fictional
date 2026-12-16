@@ -1,1 +1,3 @@
-v0.4.7 — Replace only index.html. Keep logos. New leagues use era-based geography; Realign overrides it. Legacy default alignments rebalance; renamed groups stay intact. Existing brackets continue. Conference playoffs use equal fields when possible, otherwise league-wide. Historical playoff formats are not replicated.
+Basketballverse Fictional v0.5.0 — Playoffs
+Upload index.html only. Keep your logos. Export your save before updating. Completed seasons are not replayed.
+Select series in the bracket to watch. All sim modes stop on your series result and new rounds. Sim Playoffs now pauses at the same milestones as Sim Round. Awards and the championship edition are available after the Finals in History. No trade or free agency changes.
