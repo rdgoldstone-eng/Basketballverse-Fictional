@@ -1,4 +1,4 @@
-# Basketballverse Fictional v0.4.2 — Regular Season
+# Basketballverse Fictional v0.4.3 — Regular Season
 
 Extract and upload index.html and README.md to the existing GitHub Pages root. Keep your logos and other assets. For the full simulation, start a fresh league. Returning to setup clears the current season.
 
@@ -13,3 +13,5 @@ Rotations are automatic. Player ratings and fatigue are under Players → Team r
 Controlled team: browse 80 city logos or search by nickname. Select a city to see its primary and alternate teams.
 
 My Team: inspect your roster, choose an owner strategy and protect players from future trade offers. Changes save immediately. Existing offers remain open.
+
+Standings now group teams by conference and division using saved alignment. Playoff seeding remains league-wide.
