@@ -1,4 +1,4 @@
-# Basketballverse Fictional v0.4.1 — Regular Season
+# Basketballverse Fictional v0.4.2 — Regular Season
 
 Extract and upload index.html and README.md to the existing GitHub Pages root. Keep your logos and other assets. For the full simulation, start a fresh league. Returning to setup clears the current season.
 
@@ -11,3 +11,5 @@ Simulation settings control new injuries and six pause categories. Disabling a p
 Rotations are automatic. Player ratings and fatigue are under Players → Team roster. Injuries range from short absences to season- and career-ending status. This is a single-season build: extensions and retirement status do not yet carry into a new season. Multiplayer is not included.
 
 Controlled team: browse 80 city logos or search by nickname. Select a city to see its primary and alternate teams.
+
+My Team: inspect your roster, choose an owner strategy and protect players from future trade offers. Changes save immediately. Existing offers remain open.
