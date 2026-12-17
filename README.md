@@ -1,5 +1,7 @@
-# Basketballverse Fictional v0.7.2 — Player of the Game
+# Basketballverse Fictional v0.7.3 — Trade packages
 
-Replace index.html and README.md at the repository root. Keep the logos folder. Resume your existing franchise.
+Replace index.html and README.md at the repository root. Keep existing assets and resume your save.
 
-Playoff finals show the winning team's standout player between the series score and Box score. The card uses the same game stats as the box score: points + 1.2 per rebound + 1.5 per assist, with points then assists breaking ties. No changes to simulation or save format.
+In Owner’s Office or Front Office, open Trade Machine. Select one or more players, picks, or a mix on your side. Find offers searches for the highest-valued eligible return from each willing club. Tap an offer to review or adjust it. Only Confirm trade and the final confirmation move assets.
+
+Both teams must retain 12 players, so player counts must match. Picks can be exchanged in different quantities, including picks-only deals. Salary cap, injuries, protections, deadlines and pending alerts still apply.
