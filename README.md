@@ -1,7 +1,5 @@
-# Basketballverse Fictional v0.7.1 — Role tabs and regular-season finale
+# Basketballverse Fictional v0.7.2 — Player of the Game
 
-Back up your save, then replace index.html and README.md at the repository root. Keep existing assets. Resume in the same browser.
+Replace index.html and README.md at the repository root. Keep the logos folder. Resume your existing franchise.
 
-Use the full-width gold button below the season tabs. Owner’s Office includes GM contracts, goals, strategy and trade tools. My Team keeps the roster, injuries, schedule and player protection controls. Other roles get Front Office, Coach’s Office, My Career, League Office or League Dashboard. A red count flags pending choices.
-
-After your last regular-season game, Continue to Playoffs completes any remaining CPU games, finalizes seeding and announces the matchup or elimination. Game 1 waits for you. League-only alerts remain in the feed. Resolve pending decisions first. Without a controlled club, simulation stays league-wide.
+Playoff finals show the winning team's standout player between the series score and Box score. The card uses the same game stats as the box score: points + 1.2 per rebound + 1.5 per assist, with points then assists breaking ties. No changes to simulation or save format.
