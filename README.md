@@ -1,11 +1,7 @@
-# Basketballverse Fictional v0.7.0 — Owner’s Office
+# Basketballverse Fictional v0.7.1 — Role tabs and regular-season finale
 
-Back up your franchise from Saves. Unzip and upload index.html and README.md to the root of Basketballverse-Fictional. Keep all existing assets. Return in the same browser and confirm v0.7.0.
+Back up your save, then replace index.html and README.md at the repository root. Keep existing assets. Resume in the same browser.
 
-Open My Team as Owner. Your current GM starts on a two-season contract. Compare replacements and confirm a hire to dismiss the incumbent. Renew or replace an expiring GM before the next season. Contracts track seasons, not staff payroll.
+Use the full-width gold button below the season tabs. Owner’s Office includes GM contracts, goals, strategy and trade tools. My Team keeps the roster, injuries, schedule and player protection controls. Other roles get Front Office, Coach’s Office, My Career, League Office or League Dashboard. A red count flags pending choices.
 
-Choose a franchise direction to guide trade proposals, automatic draft picks and rotation priorities. Set your target before the halfway mark. The default is a playoff appearance. You can still override rotation policy and make your own trades and picks.
-
-With trade pauses enabled, the GM looks for acceptable deals at team games 6, 24 and 40 before the deadline. No suitable deal means no proposal. Early and late rotation decisions pause separately. Past milestones are not replayed on upgraded saves.
-
-The offseason opens with a team performance grade based on the season goal and playoff results. Office history keeps previous reports and recent decisions. Other roles retain their existing controls.
+After your last regular-season game, Continue to Playoffs completes any remaining CPU games, finalizes seeding and announces the matchup or elimination. Game 1 waits for you. League-only alerts remain in the feed. Resolve pending decisions first. Without a controlled club, simulation stays league-wide.
