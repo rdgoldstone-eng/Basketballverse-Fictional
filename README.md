@@ -1,5 +1,5 @@
-# Basketballverse Fictional v0.7.4 — Standings streaks
+# Basketballverse Fictional v0.7.5
 
-Replace index.html and README.md at the repository root. Keep your existing assets and resume your franchise.
+Player of the Game appears on regular-season and playoff finals, above the controls. For multi-game simulations the card belongs to the displayed game. Regular-season box scores also include the card.
 
-Streak shows consecutive regular-season wins (green W) or losses (red L). A dash means no games played. Streaks use existing results, stay fixed during the playoffs and reset each season.
+Replace index.html in the repository root. Keep existing assets and saves.
