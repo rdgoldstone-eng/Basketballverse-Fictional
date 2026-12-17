@@ -1,2 +1,2 @@
-Basketballverse Fictional v0.6.3 — Game results & portraits
-Replace index.html only. Keep your logos and existing save. Next Game opens the next matchup without simulating it. Multi-game simulations show your latest final and a results list. Pending alerts follow the results screen. Includes v0.6.2 roster groups.
+Basketballverse Fictional v0.6.4 — Positional lineups
+Replace only index.html. Existing saves supported. PG, SG, SF, PF and C are selected by position and team strategy. Shortages use nearest available positions. Bench substitutions use natural or adjacent positions; otherwise the starter stays on. Previously recorded games retain their original rotations.
