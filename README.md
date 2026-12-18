@@ -1,4 +1,5 @@
-Basketballverse Fictional v0.7.11
+Basketballverse Fictional v0.7.12
 
-Upload only index.html. Existing saves are supported.
-Trade Machine: select another team's assets and tap Find offers to see up to five acceptable packages. Any selected outgoing assets are included. Review before confirming. Select only your assets to search the league as before.
+Replace only index.html. Resume your save. In My Team, use Position on a player between games (Owner, GM or Coach). Choose the original position to switch back. The rotation is automatic.
+
+New Future Era rosters and future draft classes include taller centers and varied big-man skills. Existing players retain their measurements and ratings.
