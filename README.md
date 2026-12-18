@@ -1,7 +1,7 @@
-# Basketballverse Fictional v0.7.8 — Franchise direction
+# Basketballverse Fictional v0.7.9 — Player happiness and contracts
 
-Replace index.html at the repository root. Existing contracts remain intact. Losing seasons and tenure begin tracking from this update, not retroactively.
+Replace index.html. Back up your save before refreshing. Current deals are preserved.
 
-League activity → Front office outlook shows direction and team loyalty. Check the trade block and league wire for veteran listings. CPU trades must be enabled. CPU clubs can shop a veteran during a rebuild or reconsider a star after repeated losing seasons together. Buyers must meet value, roster and cap checks. Your controlled team remains yours.
+Owner/GM: My Team → Happiness & contract. Interest is a score, not a probability. Player priorities weight the score, which affects willingness and asking price. Playing time uses minutes when available. Market fit is a fictional preference.
 
-Players → Team roster → expand a player to see loyalty. Offseason free agency distinguishes player decisions from team decisions. Existing three-year re-signing terms are unchanged.
+With one or two years left during the season, choose 1–5 additional years at the displayed price. Confirm to sign. The salary changes only after the old deal ends. Offseason retention allows expiring deals and one remaining year. Projected room counts commitments for the first new year, not future roster changes. Open market offers are still two years.
