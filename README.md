@@ -1,3 +1,4 @@
-Basketballverse Fictional v0.7.10
+Basketballverse Fictional v0.7.11
 
-Replace only index.html in the repository root. Trade Machine player cards now show height on both sides. No save reset required.
+Upload only index.html. Existing saves are supported.
+Trade Machine: select another team's assets and tap Find offers to see up to five acceptable packages. Any selected outgoing assets are included. Review before confirming. Select only your assets to search the league as before.
