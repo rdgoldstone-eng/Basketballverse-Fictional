@@ -1,7 +1,5 @@
-# Basketballverse Fictional v0.7.6
+# Basketballverse Fictional v0.7.7 — Draft portraits
 
-Replace index.html at the repository root. No new assets required.
+Replace index.html at the repository root. No asset upload or restart needed.
 
-Owner’s Office: select a starting position. With trade offer pauses enabled, the GM searches for upgrades at team games 6, 24 and 40 before the deadline. Proposals may include one outgoing pick. Decline to continue searching, approve to clear the request, or choose GM discretion.
-
-My Team and expanded Players roster entries show playoff averages for the current postseason. Only games played count. Review before entering the offseason.
+The prospect board cycles through all 100 era portraits before repeating. Up to 33 clubs get distinct portraits across their entire draft pool. Larger pools spread repeats out in initial board order. Actual pick order can differ. Active drafts from older saves receive a one-time refresh including drafted rookies. Completed offseasons and veteran portraits are unchanged.
