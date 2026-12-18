@@ -1,5 +1,5 @@
-Basketballverse Fictional v0.8.1 — Award Races
-
-Replace index.html only. Award Races shows five contenders per category and the top three in the playoffs. The championship newspaper announces winners. Finals MVP stays separate.
-
-Most Improved needs a prior season recorded by this build; existing completed newspapers are not rewritten. Weekly comparisons and points per play begin after installation. Coaching honors track the franchise, not individual staff. Earlier honors match by name where no player identifier was recorded.
+Basketballverse Fictional v0.9.0 — Coaching
+Back up your save first. Replace index.html only; keep existing assets. Reload and open the same save.
+Owner’s Office: expand a staff member for history and ratings. During offseason open Coaching staff to extend, replace or promote. Coaching pay is informational, separate from player cap. Expiring contracts automatically renew if retained.
+Coach role: Game plan sets systems, scoring priorities, pace, threes, starter minutes and regular-season defensive focus. Resets at season rollover. Focus follows the player ID until changed. CPU systems affect play too.
+Most recent archived championship season is attributed to initial staff by team name. Older seasons remain unattributed. Playoff records count archived series only. Career records update after the Finals. Staff use initials. No live coaching editor.
