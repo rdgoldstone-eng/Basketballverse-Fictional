@@ -1,32 +1,29 @@
-# Basketballverse Fictional v0.9.7 | The Expansion Update
+# Basketballverse Fictional v0.9.7a | Permanent League Expansion
 
-## Install without losing your universe
-1. In your existing game, use **Saves → Export** to make a backup of the current universe.
-2. Unzip this package and replace **index.html** and **README.md** at the existing site root. Keep your existing logos, portraits and other asset files. This is an update, not a standalone complete asset pack.
-3. Reload the same site URL in the same browser. Confirm the header and footer say **v0.9.7**. Resume your existing save. Never use “Reset season & edit league” to perform an offseason expansion.
-4. Finish the current season and open the championship newspaper, then continue to the offseason.
+## Install (same save)
+1. In your current game, use **Saves → Export** to make a backup of your universe.
+2. Unzip this update, replace **index.html** and **README.md** at your existing site root, and keep all existing logos, portraits, and other assets.
+3. Reload the same URL in the same browser. Confirm **v0.9.7a** in the header/footer. Do not reset your season.
+4. If already in the offseason, resume your existing stage; no expansion is automatically approved.
 
-## Expand to 32 teams
-After Retirements, on the **Player development** offseason stage, Owner or Commissioner can open the league expansion panel. It is available for a 30-team league that does not already have Las Vegas or Vancouver. It doesn't expand the league just by installing the update.
-- Choose the Las Vegas identity (Stars, Atoms or Rattlers) and Vancouver identity (Mounties, Ravens or Wolves), subject to existing identical nicknames. Existing era logos are reused.
-- Review the proposed eight divisions; the Indianapolis test universe defaults to Memphis moving East. Adjust division assignments if desired. Each division must have four teams.
-- Review up to eight protected players on your team, including expiring contract rights. The other clubs protect their highest-rated eight automatically. All available players are protected when fewer than eight remain.
-- Approve the expansion draft. Las Vegas and Vancouver alternate automatically, up to 12 choices each. No original franchise can lose more than one player. Contracts and career records move with the player. An expiring deal transfers its negotiating rights, not a guaranteed new contract; that player can still enter normal free agency. If the available pool runs short, incoming clubs fill vacancies through the rookie draft and free agency.
-- New clubs have picks #5 and #6 in the first round (after the four lottery positions), plus the first two second-round picks. Previously traded picks retain their existing owners.
-- Finish the usual offseason. The new teams and realignment become effective when the next season starts. The expansion recap and draft results are recorded in the offseason newspaper.
-- Next season uses 82 games, 41 home and 41 away per franchise: 18 division, 36 other same-conference, and 28 interconference. Four rotating opposite-conference clubs are played once; the others twice.
+## Permanent league expansion
+- Owner and Commissioner see League Expansion in their office and during every offseason.
+- On Retirements, choose **Continue to expansion planning**, or continue to Player Development normally. Player Development is the actual expansion window before the rookie lottery. If already beyond the development stage, the panel stays visible but explains that changes must wait until the next offseason to preserve completed draft results.
+- Add one to four teams per offseason from unused markets and prebuilt identities, avoiding duplicate cities and exact nicknames. Expansion is optional and available regardless of starting team count, as long as unused markets remain.
+- For a 30-team league with Las Vegas and Vancouver available, the default proposal is Las Vegas Stars and Vancouver Mounties. Change either city, identity, or the number of clubs. Review, edit or auto-balance conference/division assignments.
+- A 32-team league has eight four-team divisions by default; in the Indianapolis universe the proposed realignment moves Memphis East. Other league sizes use two, four, six or eight divisions according to size; the two conferences and divisions stay balanced within one team.
+- Protect eight players from your team (or all if fewer), including expiring contract rights. CPU teams protect their strongest eight. New teams alternate selections, up to 12 each, with a maximum of one loss per original team. Drafted contract rights do not guarantee a re-signing; players may still enter free agency.
+- Existing franchise IDs, draft-pick ownership, championship histories, coaches, and career records stay intact. New clubs receive first-round slots after the first four original slots and the first available second-round slots, in expansion order.
+- Complete all normal offseason stages. Expansion and alignment take effect at the season opener; the offseason newspaper includes the draft selections.
+- 32-team seasons retain the v0.9.7 schedule: 82 games, 41 home/41 away, 18 divisional, 36 other conference, 28 opposite conference. Other expanded league sizes use a balanced rotating-opponent schedule with 41 home/41 away for an 82-game season. Historical odd game totals are increased by one when an odd team count would make the original total impossible.
 
 ## Play-In Tournament
-Turn the next-season Play-In Tournament on or off in Owner/Commissioner offseason league governance. Expansion enables it by default; you can change that choice before the offseason preview. It requires at least ten teams in each conference. Rules do not retrofit an already-active postseason.
+The optional Play-In Tournament remains available with at least ten clubs per conference. It is enabled by default for the initial eligible expansion if no prior rule has been saved, and future decisions can be changed in the offseason before the Season Preview. Seeds 1–6 automatically qualify; 7 hosts 8, and 9 hosts 10. The 7/8 winner becomes #7. The 7/8 loser hosts the 9/10 winner for #8. Watch or simulate each game. Play-in records and player/coaching statistics are separate; eliminated play-in teams are eligible for the lottery. Current active playoff brackets are not retroactively changed.
 
-Seeds 1–6 qualify. #7 hosts #8 for playoff seed 7; #9 hosts #10 in an elimination game; the 7/8 loser hosts the 9/10 winner for playoff seed 8. Watch or simulate each of the six league-wide games and then continue to the playoff bracket. Play-in wins, losses, and player stats are separate from regular-season and playoff records. Results are saved and also appear in the championship edition. Eliminated teams are eligible for the following draft lottery. The standings playoff-race table identifies the top six and play-in teams.
+Proper standings tiebreakers remain: win percentage, head-to-head record among tied teams, division record when all tied clubs share a division, conference record, point differential, and original franchise order for an exact tie.
 
-Ties now use win percentage, head-to-head percentage among the tied teams, division percentage (when all tied clubs share a division), conference percentage, average point differential, then original franchise order as the final exact-tie fallback.
-
-## Existing v0.9.6a features retained
-- Owner's Office → Coaching staff: promote/demote between head and assistant jobs, retain staff, rehire former staff, manage contracts and associate head coach.
-- Prior HC stints and championship history retained; current games stay attached to the appropriate coach. Career & honors → Correct older championship credits permits manually verifying older championships where no archived roster exists.
-- Trade machine, player career history, and the previous league assets remain in place.
+## Previous updates retained
+v0.9.6a coaching staff promotions/demotions, rehire, contracts, championship credits/career tracking; v0.9.7 expansion draft, playoff reform, standings and preservation of saves.
 
 ## Verification
-The update was tested using a generated v0.9.6a 30-team save, a complete simulated season and playoffs, migration to v0.9.7, expansion, the full draft/free-agency/cuts offseason, a 32-team 1,312-game season, six play-in games (including the watch-game completion path), playoff seeding, export/decode/reload and the following championship and draft order. The user's particular Indianapolis save and live browser layout were not available for verification. Export a backup before installing.
+Engine tests used a generated v0.9.7 universe already in the 2035–36 offseason (Retirements), expanded 30 to 32, completed the next season and play-in/playoffs, expanded a second time to 33, verified pick counts, balanced scheduling and save decoding/reload. Alignment and 82-game scheduling were additionally exercised at multiple league sizes from eight through 60. The specific Indianapolis save and actual browser rendering were not tested. Maintain a backup.
